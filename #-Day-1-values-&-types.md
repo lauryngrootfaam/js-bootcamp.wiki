@@ -1,6 +1,3 @@
-Welcome to the js-bootcamp wiki!
-
-# Day 1 values & types
 ## The intro & the first chapter of the Eloquent JavaScript book.
 Het eerste hoofdstuk van het boek “The Eloquent JavaScript” ging vooral over datatypes, waarden en de verschillende operators die er gebruikt worden tijdens het programmeren. Ik heb mijzelf weer aangeleerd hoe je van een decimaal getal naar een binair getal gaat en andersom. De meeste stof die ik gelezen heb in dit artikel wist ik al, maar het was fijn om het nog een keer gelezen te hebben. De empthy values (null en undefined) vond ik wel interessant want dit wist ik nog niet. Bijvoorbeeld war NaN betekent “not a number” (geen nummer dus). En dat javascript dus automatisch een string met een nummer erin, omzet tot een normale nummer. Dit kan je dus voorkomen door 3 “gelijk aan”-operators (===) te gebruiken.
 
